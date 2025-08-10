@@ -1,0 +1,14 @@
+# Dependencias del Windows System Cleaner
+# Bibliotecas estándar de Python (incluidas por defecto):
+# tkinter - Interfaz gráfica
+# os - Operaciones del sistema
+# shutil - Utilidades de archivos
+# tempfile - Archivos temporales
+# threading - Hilos
+# time - Funciones de tiempo
+# pathlib - Rutas de archivos
+# platform - Información del sistema
+
+# Dependencias opcionales (mejorarán la funcionalidad si están disponibles):
+psutil>=5.8.0  # Para información avanzada del sistema (opcional)
+cx-Freeze>=6.0  # Para crear ejecutable (solo para desarrollo)
